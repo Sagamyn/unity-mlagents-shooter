@@ -1,0 +1,22 @@
+behaviors:
+  MoveToGoal:
+
+    trainer_type: ppo
+    checkpoint_interval: 50000
+    keep_checkpoints: 65
+    hyperparameters:
+      batch_size: 64
+      buffer_size: 2048
+      learning_rate: 0.0003
+
+    network_settings:
+      normalize: true
+      hidden_units: 128
+      num_layers: 2
+
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+
+    max_steps: 1500000
