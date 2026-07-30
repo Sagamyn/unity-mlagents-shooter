@@ -123,9 +123,7 @@ Drag the exported `.onnx` from `results/<run-id>/` into the `Model` field on the
 
 Training progress is tracked via TensorBoard, including per-milestone custom stats (fraction of episodes reaching each goal) rather than cumulative reward alone, since aggregate reward is hard to interpret for a multi-stage task.
 
-<!-- Add your TensorBoard screenshots here, e.g.:
-<p align="center"><img src="docs/training-curves.png" width="700"></p>
--->
+<img width="500" height="500" alt="Screenshot 2026-07-30 211429" src="https://github.com/user-attachments/assets/1ce8021f-cafc-4aff-ac3e-201f402bff88" />
 
 | Stage | Milestone tracked | Result |
 |---|---|---|
